@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="PruebasRegresionMinCuad.RegresionMinCuadTest" time="0.277" tests="3" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="22"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\LENOVO\OneDrive\Documentos\NetBeansProjects\pruebaRegresionMinCuad\target\test-classes;C:\Users\LENOVO\OneDrive\Documentos\NetBeansProjects\pruebaRegresionMinCuad\target\classes;C:\Users\LENOVO\.m2\repository\com\mycompany\PruebaSolucionEcuaciones\1.0-SNAPSHOT\PruebaSolucionEcuaciones-1.0-SNAPSHOT.jar;C:\Users\LENOVO\.m2\repository\org\netbeans\external\AbsoluteLayout\RELEASE220\AbsoluteLayout-RELEASE220.jar;C:\Users\LENOVO\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\LENOVO\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\LENOVO\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\LENOVO\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\LENOVO\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\LENOVO\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\LENOVO\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\LENOVO\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Hermosillo"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="22"/>
+    <property name="user.country" value="MX"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-22\bin"/>
+    <property name="sun.java.command" value="C:\Users\LENOVO\AppData\Local\Temp\surefire15603533356719129341\surefirebooter-20251102164617690_3.jar C:\Users\LENOVO\AppData\Local\Temp\surefire15603533356719129341 2025-11-02T16-46-17_428-jvmRun1 surefire-20251102164617690_1tmp surefire_0-20251102164617690_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\LENOVO\OneDrive\Documentos\NetBeansProjects\pruebaRegresionMinCuad\target\test-classes;C:\Users\LENOVO\OneDrive\Documentos\NetBeansProjects\pruebaRegresionMinCuad\target\classes;C:\Users\LENOVO\.m2\repository\com\mycompany\PruebaSolucionEcuaciones\1.0-SNAPSHOT\PruebaSolucionEcuaciones-1.0-SNAPSHOT.jar;C:\Users\LENOVO\.m2\repository\org\netbeans\external\AbsoluteLayout\RELEASE220\AbsoluteLayout-RELEASE220.jar;C:\Users\LENOVO\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\LENOVO\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\LENOVO\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\LENOVO\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\LENOVO\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\LENOVO\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\LENOVO\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\LENOVO\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\LENOVO"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-22"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\LENOVO\OneDrive\Documentos\NetBeansProjects\pruebaRegresionMinCuad"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\LENOVO\AppData\Local\Temp\surefire15603533356719129341\surefirebooter-20251102164617690_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="22.0.2+9-70"/>
+    <property name="user.name" value="LENOVO"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\ApacheNetbeans\NetBeans-22\netbeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\LENOVO\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\LENOVO\AppData\Local\Temp\"/>
+    <property name="java.version" value="22.0.2"/>
+    <property name="user.dir" value="C:\Users\LENOVO\OneDrive\Documentos\NetBeansProjects\pruebaRegresionMinCuad"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Git\cmd;C:\Users\LENOVO\AppData\Local\Microsoft\WindowsApps;C:\Users\LENOVO\AppData\Local\Programs\Microsoft VS Code\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="22.0.2+9-70"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="66.0"/>
+  </properties>
+  <testcase name="testRegresionPolinomial" classname="PruebasRegresionMinCuad.RegresionMinCuadTest" time="0.132">
+    <system-out><![CDATA[Tabla de puntos (x, y) - Regresion Polinomial:
+Puntos (x, y):
+---------------------
+x =   0.0000   y =   1.2000
+x =   2.0000   y =   0.6000
+x =   4.0000   y =   0.4000
+x =   6.0000   y =  -0.2000
+x =   9.0000   y =   0.0000
+x =  11.0000   y =  -0.6000
+x =  13.0000   y =  -0.4000
+x =  15.0000   y =  -0.2000
+x =  17.0000   y =  -0.4000
+x =  19.0000   y =   0.2000
+x =  23.0000   y =   0.4000
+x =  25.0000   y =   1.2000
+
+PASOS DEL METODO GAUSS-JORDAN
+Pivoteo entre fila 1 y fila 3
+2456.0000 47484.0000 986264.0000 734.6000 
+144.0000 2456.0000 47484.0000  23.0000 
+ 12.0000 144.0000 2456.0000   2.2000 
+
+Pivote: a[1][1] = 2456.0000
+  1.0000  19.3339 401.5733   0.2991 
+144.0000 2456.0000 47484.0000  23.0000 
+ 12.0000 144.0000 2456.0000   2.2000 
+
+a[2][j] = a[2][j] - 144.0000 * a[1][j]
+  1.0000  19.3339 401.5733   0.2991 
+  0.0000 -328.0782 -10342.5537 -20.0710 
+ 12.0000 144.0000 2456.0000   2.2000 
+
+a[3][j] = a[3][j] - 12.0000 * a[1][j]
+  1.0000  19.3339 401.5733   0.2991 
+  0.0000 -328.0782 -10342.5537 -20.0710 
+  0.0000 -88.0065 -2362.8795  -1.3893 
+
+Pivote: a[2][2] = -328.0782
+  1.0000  19.3339 401.5733   0.2991 
+ -0.0000   1.0000  31.5247   0.0612 
+  0.0000 -88.0065 -2362.8795  -1.3893 
+
+a[1][j] = a[1][j] - 19.3339 * a[2][j]
+  1.0000   0.0000 -207.9206  -0.8837 
+ -0.0000   1.0000  31.5247   0.0612 
+  0.0000 -88.0065 -2362.8795  -1.3893 
+
+a[3][j] = a[3][j] - -88.0065 * a[2][j]
+  1.0000   0.0000 -207.9206  -0.8837 
+ -0.0000   1.0000  31.5247   0.0612 
+  0.0000   0.0000 411.4962   3.9948 
+
+Pivote: a[3][3] = 411.4962
+  1.0000   0.0000 -207.9206  -0.8837 
+ -0.0000   1.0000  31.5247   0.0612 
+  0.0000   0.0000   1.0000   0.0097 
+
+a[1][j] = a[1][j] - -207.9206 * a[3][j]
+  1.0000   0.0000   0.0000   1.1348 
+ -0.0000   1.0000  31.5247   0.0612 
+  0.0000   0.0000   1.0000   0.0097 
+
+a[2][j] = a[2][j] - 31.5247 * a[3][j]
+  1.0000   0.0000   0.0000   1.1348 
+ -0.0000   1.0000   0.0000  -0.2449 
+  0.0000   0.0000   1.0000   0.0097 
+
+x1 = 1.1348
+x2 = -0.2449
+x3 = 0.0097
+Polinomio ajustado:
+y = 1.134781*x^0 -0.244861*x^1 +0.009708*x^2 
+]]></system-out>
+  </testcase>
+  <testcase name="testRegresionLinealSimple" classname="PruebasRegresionMinCuad.RegresionMinCuadTest" time="0.03">
+    <system-out><![CDATA[Tabla de puntos (x, y) - Regresion Lineal Simple:
+Puntos (x, y):
+---------------------
+x =   1.0000   y =   9.9000
+x =   2.0000   y =   9.0000
+x =   3.0000   y =   8.1000
+x =   4.0000   y =   7.1000
+x =   5.0000   y =   6.2000
+x =   6.0000   y =   5.3000
+x =   7.0000   y =   4.4000
+x =   8.0000   y =   3.6000
+x =   9.0000   y =   2.7000
+x =  10.0000   y =   1.8000
+x =  11.0000   y =   1.0000
+x =  12.0000   y =  -0.7000
+x =  13.0000   y =  -1.5000
+x =  14.0000   y =  -2.3000
+
+PASOS DEL METODO GAUSS-JORDAN
+Pivoteo entre fila 1 y fila 2
+105.0000 1015.0000 196.2000 
+ 14.0000 105.0000  54.6000 
+
+Pivote: a[1][1] = 105.0000
+  1.0000   9.6667   1.8686 
+ 14.0000 105.0000  54.6000 
+
+a[2][j] = a[2][j] - 14.0000 * a[1][j]
+  1.0000   9.6667   1.8686 
+  0.0000 -30.3333  28.4400 
+
+Pivote: a[2][2] = -30.3333
+  1.0000   9.6667   1.8686 
+ -0.0000   1.0000  -0.9376 
+
+a[1][j] = a[1][j] - 9.6667 * a[2][j]
+  1.0000   0.0000  10.9319 
+ -0.0000   1.0000  -0.9376 
+
+x1 = 10.9319
+x2 = -0.9376
+Polinomio ajustado:
+y = 10.931868*x^0 -0.937582*x^1 
+]]></system-out>
+  </testcase>
+  <testcase name="testRegresionLinealMultiple" classname="PruebasRegresionMinCuad.RegresionMinCuadTest" time="0.027">
+    <system-out><![CDATA[Tabla de puntos (x1, x2, y) - Regresion Lineal Multiple:
+Puntos para regresion lineal multiple:
+   x1	    x2	     y
+  1.0000	  1.0000	 18.0000
+  1.0000	  2.0000	 12.8000
+  2.0000	  1.0000	 25.7000
+  2.0000	  2.0000	 20.6000
+  3.0000	  1.0000	 35.0000
+  3.0000	  2.0000	 29.8000
+  4.0000	  1.0000	 45.5000
+  4.0000	  2.0000	 40.3000
+
+PASOS DEL METODO GAUSS-JORDAN (RLM)
+Pivoteo entre fila 1 y fila 2
+ 20.0000  60.0000  30.0000 661.0000 
+  8.0000  20.0000  12.0000 227.7000 
+ 12.0000  30.0000  20.0000 331.2000 
+
+Pivote: a[1][1] = 20.0000
+  1.0000   3.0000   1.5000  33.0500 
+  8.0000  20.0000  12.0000 227.7000 
+ 12.0000  30.0000  20.0000 331.2000 
+
+a[2][j] = a[2][j] - 8.0000 * a[1][j]
+  1.0000   3.0000   1.5000  33.0500 
+  0.0000  -4.0000   0.0000 -36.7000 
+ 12.0000  30.0000  20.0000 331.2000 
+
+a[3][j] = a[3][j] - 12.0000 * a[1][j]
+  1.0000   3.0000   1.5000  33.0500 
+  0.0000  -4.0000   0.0000 -36.7000 
+  0.0000  -6.0000   2.0000 -65.4000 
+
+Pivoteo entre fila 2 y fila 3
+  1.0000   3.0000   1.5000  33.0500 
+  0.0000  -6.0000   2.0000 -65.4000 
+  0.0000  -4.0000   0.0000 -36.7000 
+
+Pivote: a[2][2] = -6.0000
+  1.0000   3.0000   1.5000  33.0500 
+ -0.0000   1.0000  -0.3333  10.9000 
+  0.0000  -4.0000   0.0000 -36.7000 
+
+a[1][j] = a[1][j] - 3.0000 * a[2][j]
+  1.0000   0.0000   2.5000   0.3500 
+ -0.0000   1.0000  -0.3333  10.9000 
+  0.0000  -4.0000   0.0000 -36.7000 
+
+a[3][j] = a[3][j] - -4.0000 * a[2][j]
+  1.0000   0.0000   2.5000   0.3500 
+ -0.0000   1.0000  -0.3333  10.9000 
+  0.0000   0.0000  -1.3333   6.9000 
+
+Pivote: a[3][3] = -1.3333
+  1.0000   0.0000   2.5000   0.3500 
+ -0.0000   1.0000  -0.3333  10.9000 
+ -0.0000  -0.0000   1.0000  -5.1750 
+
+a[1][j] = a[1][j] - 2.5000 * a[3][j]
+  1.0000   0.0000   0.0000  13.2875 
+ -0.0000   1.0000  -0.3333  10.9000 
+ -0.0000  -0.0000   1.0000  -5.1750 
+
+a[2][j] = a[2][j] - -0.3333 * a[3][j]
+  1.0000   0.0000   0.0000  13.2875 
+ -0.0000   1.0000   0.0000   9.1750 
+ -0.0000  -0.0000   1.0000  -5.1750 
+
+x1 = 13.2875
+x2 = 9.1750
+x3 = -5.1750
+y = 13.287500 + 9.175000*x1 + -5.175000*x2
+]]></system-out>
+  </testcase>
+</testsuite>
